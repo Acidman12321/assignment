@@ -1,0 +1,9 @@
+[gd_scene format=3 uid="uid://rnqtlygg2mmh"]
+
+[ext_resource type="Script" uid="uid://crc325kowmksy" path="res://spawnit.gd" id="1_3a72r"]
+
+[node name="Node2D" type="Node2D" unique_id=262080605]
+
+[node name="Node2D" type="Node2D" parent="." unique_id=13701065]
+position = Vector2(574, 339)
+script = ExtResource("1_3a72r")

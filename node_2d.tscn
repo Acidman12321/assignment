@@ -1,0 +1,19 @@
+[gd_scene format=3 uid="uid://bc01f7vr281gc"]
+
+[ext_resource type="PackedScene" uid="uid://dip6nbd2h2uhl" path="res://spawniti.tscn" id="1_wtcfe"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_wtcfe"]
+
+[node name="Node2D" type="Node2D" unique_id=331235163]
+
+[node name="spawniti" parent="." unique_id=1835168599 instance=ExtResource("1_wtcfe")]
+position = Vector2(563, 306)
+
+[node name="Area2D" type="Area2D" parent="." unique_id=928841500]
+position = Vector2(31, 182.99998)
+scale = Vector2(-5952845, -28893.307)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=1812418990]
+position = Vector2(-2.8053812e-05, -5.2810806e-10)
+scale = Vector2(41.769615, 1.8292634)
+shape = SubResource("CircleShape2D_wtcfe")
